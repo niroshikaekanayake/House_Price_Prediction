@@ -57,20 +57,23 @@ to get ideas about house price variation around India.
 - After tuning,Random Forest imprved toa an RMSE of 0.360 
 
 ## Final results
-- Model: Random Forest (tuned with grid search)
-- Test R2: 0.80
-- Typical (median) error: about 20%
+- Model     : Random Forest (tuned with grid search)
+- Test R2   : 0.80
+- Typical (median) error : about 20%
 
 ## Limitations
 - Prices are listing prices, not final sale prices
 - Works only for the locations in the dataset
-- Typical error is about 20%: half of the test predictions are off by more than abut 20%
-- Feature importance has not bee analysed yet
+- Typical error is about 20%: half of the test predictions are off by more than about 20%
+- Feature importance has not been analysed yet
 
 ## How to run
 ```
 pip install -r requirements.txt
 streamlit run app.py
 ```
+## Live app
+[Try the app](https://housepriceprediction-niroshikaekanayake.streamlit.app)
+
 Note: prices are estimated based on listing data
 
