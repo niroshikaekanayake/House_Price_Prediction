@@ -41,7 +41,7 @@ to get ideas about house price variation around India.
 
 **Correlations with price**: Bathroom(0.70), BHK(0.66), Carpet Area(0.68) are the strongest links to Log_amount.
 
-**Correlation between features**: Carpet Area, Bathroom, and BHK correlate with each other(CA-B :0.72, CA-BHK :0.71, B-BHK :0.80). They carry overlapping information, which matters mainly for linear models.
+**Correlation between features**: Carpet Area, Bathroom, and BHK correlate with each other(Carpet Area -Bathroom :0.72, Carpet Area -BHK :0.71, Bathroom -BHK :0.80). They carry overlapping information, which matters mainly for linear models.
 
 
 ## Model Comparisons
