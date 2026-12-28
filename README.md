@@ -77,3 +77,10 @@ streamlit run app.py
 
 Note: prices are estimated based on listing data
 
+## API (runs locally)
+Built with FasrAPI, with input validation.
+```
+uvicorn api:app --reload
+```
+
+Then open http://127.0.0.1:8000/docs
